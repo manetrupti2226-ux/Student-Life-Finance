@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Life & Finance</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#home">Student Life & Finance</a>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#budgeting">Budgeting</a>
+        <a href="#wellness">Wellness</a>
+        <a href="#resources">Resources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div>
+        <h1>Live well, spend smart, study stronger.</h1>
+        <p>Practical advice, tools, and resources to help students manage finances, maintain wellbeing, and thrive on campus.</p>
+        <a class="button" href="#budgeting">Start budgeting</a>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1519455953755-af066f52f1d7?auto=format&fit=crop&w=900&q=80" alt="Students studying together" />
+      </div>
+    </section>
+
+    <section id="budgeting" class="section container">
+      <div class="section-header">
+        <span>Budgeting</span>
+        <h2>Track your money with confidence.</h2>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Plan expenses</h3>
+          <p>Break down rent, food, transport, and study costs so you know exactly where your money is going.</p>
+        </article>
+        <article class="card">
+          <h3>Save smarter</h3>
+          <p>Use small weekly goals and automatic savings habits to build an emergency buffer over time.</p>
+        </article>
+        <article class="card">
+          <h3>Build credit</h3>
+          <p>Learn the basics of credit cards, loans, and repayment to protect your financial future.</p>
+        </article>
+      </div>
+      <div class="calculator card highlight">
+        <h3>Monthly budget calculator</h3>
+        <div class="calculator-grid">
+          <label>
+            Income
+            <input type="number" id="income" placeholder="0" min="0" value="1200" />
+          </label>
+          <label>
+            Housing
+            <input type="number" id="housing" placeholder="0" min="0" value="400" />
+          </label>
+          <label>
+            Food
+            <input type="number" id="food" placeholder="0" min="0" value="200" />
+          </label>
+          <label>
+            Transport
+            <input type="number" id="transport" placeholder="0" min="0" value="80" />
+          </label>
+          <label>
+            Study Supplies
+            <input type="number" id="supplies" placeholder="0" min="0" value="50" />
+          </label>
+          <label>
+            Leisure
+            <input type="number" id="leisure" placeholder="0" min="0" value="100" />
+          </label>
+        </div>
+        <button id="calculateBtn" class="button small">Calculate balance</button>
+        <p id="budgetResult" class="result">Your remaining balance will appear here.</p>
+      </div>
+    </section>
+
+    <section id="wellness" class="section container alternate">
+      <div class="section-header">
+        <span>Wellness</span>
+        <h2>Balance study, health, and social life.</h2>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>Study routines</h3>
+          <p>Build consistent habits, use focused study blocks, and avoid burnout with realistic pacing.</p>
+        </article>
+        <article class="card">
+          <h3>Mental health</h3>
+          <p>Keep stress in check with exercise, rest, and campus support networks.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="resources" class="section container">
+      <div class="section-header">
+        <span>Resources</span>
+        <h2>Helpful guides and tools for student success.</h2>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Scholarships & grants</h3>
+          <p>Discover funding options, application tips, and ways to reduce tuition burden.</p>
+        </article>
+        <article class="card">
+          <h3>Affordable meals</h3>
+          <p>Find recipes, grocery hacks, and campus-friendly shopping strategies.</p>
+        </article>
+        <article class="card">
+          <h3>Time management</h3>
+          <p>Use planners, digital tools, and weekly reviews to keep coursework on track.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>Student Life & Finance • Tips for managing money, wellbeing, and campus life.</p>
+      <small>Built for students who want simple, practical support.</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
